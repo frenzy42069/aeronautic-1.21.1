@@ -13,7 +13,10 @@ DST="$ROOT/minecraft/config-local/$REL"
 
 mkdir -p "$(dirname "$DST")"
 cp "$SRC" "$DST"
+# Apply immediately so the game sees it on next launch, without waiting for update.sh
+cp "$DST" "$SRC"
 echo "Override created: minecraft/config-local/$REL"
+echo "Applied to minecraft/config/ now — active on next launch."
 echo "Edit it now — scripts/update.sh re-applies it after every pull."
 echo "Reset to pack default:  rm minecraft/config-local/$REL"
 
