@@ -56,6 +56,17 @@ Update with either:
 
 `.gitattributes` pins `*.sh` to LF so Windows checkouts never mangle the scripts.
 
+## Non-technical clients (no git knowledge)
+
+Two double-clickable entry points at the instance root:
+
+| File | What it does |
+|---|---|
+| `Install-Aeronautic.cmd` | installs git + Git LFS if missing (portable, no admin), clones the pack into Prism's instances folder, pulls LFS binaries |
+| `Update-Aeronautic.cmd` | updates in place: fetch → pull → stash/restore local edits → LFS pull → re-apply config overrides |
+
+Both open a console window, print plain-language progress, and wait for Enter at the end. Linux/macOS clients run `scripts/update.sh` (double-click opens a terminal on most desktops); it bootstraps git-lfs into `~/.local/bin` itself if missing.
+
 ## Server
 
 Two ways:

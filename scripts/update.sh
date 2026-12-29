@@ -54,10 +54,30 @@ fi
 
 # LFS objects for large binaries (big resourcepacks / mods)
 if [ -f .gitattributes ] && grep -q 'filter=lfs' .gitattributes; then
+  if ! command -v git-lfs >/dev/null 2>&1; then
+    # Bootstrap a portable git-lfs into ~/.local/bin — no sudo needed.
+    mkdir -p "$HOME/.local/bin"
+    case "$(uname -s)" in
+      Linux)  LFS_URL="https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-linux-amd64-v3.8.1.tar.gz"; LFS_KIND=tgz;;
+      Darwin) LFS_URL="https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-darwin-amd64-v3.8.1.zip";   LFS_KIND=zip;;
+      *)      LFS_URL="";;
+    esac
+    if [ -n "$LFS_URL" ] && command -v curl >/dev/null 2>&1; then
+      echo "Bootstrapping git-lfs into ~/.local/bin (once)..."
+      tmp="$(mktemp)"
+      curl -fsSL "$LFS_URL" -o "$tmp" || true
+      case "$LFS_KIND" in
+        tgz) tar xzf "$tmp" -C "$HOME/.local/bin" --strip-components=1 git-lfs 2>/dev/null || true;;
+        zip) unzip -q -j "$tmp" git-lfs -d "$HOME/.local/bin" 2>/dev/null || true;;
+      esac
+      rm -f "$tmp"
+      export PATH="$HOME/.local/bin:$PATH"
+    fi
+  fi
   if command -v git-lfs >/dev/null 2>&1; then
     git lfs pull || echo "git lfs pull failed — run: git lfs install && git lfs pull"
   else
-    echo "WARNING: repo uses Git LFS but git-lfs is not installed."
+    echo "WARNING: repo uses Git LFS but git-lfs could not be bootstrapped."
     echo "  Install git-lfs, then run: git lfs install && git lfs pull"
   fi
 fi
