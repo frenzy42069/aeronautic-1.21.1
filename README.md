@@ -1,0 +1,52 @@
+# aeronautic 1.21.1
+
+Minecraft 1.21.1 modpack (NeoForge 21.1.268) shipped as a **PrismLauncher instance that is also a git repository**. Clients update with `git pull` instead of re-downloading every file.
+
+## Layout
+
+| Path | Tracked? | Purpose |
+|---|---|---|
+| `instance.cfg`, `mmc-pack.json`, icon png | yes | Prism instance definition (Java settings sanitized) |
+| `minecraft/mods/` | yes | 170 mods |
+| `minecraft/config/`, `kubejs/`, `data/`, `tacz/`, `resourcepacks/` | yes | pack content |
+| `minecraft/saves/`, `logs/`, `options.txt`, `servers.dat`, `xaero/`, … | no | per-client runtime state (`.gitignore`) |
+| `scripts/` | yes | build + update tooling |
+| `.github/workflows/release.yml` | yes | CI/CD |
+
+## Client install
+
+```bash
+git clone <repo-url> ~/.local/share/PrismLauncher/instances/aeronautic-1.21.1
+```
+
+Prism picks up `instance.cfg` from the folder automatically. Java is resolved per-client (`AutomaticJava=true`), no absolute paths baked in.
+
+## Client update (git, no full re-download)
+
+```bash
+cd ~/.local/share/PrismLauncher/instances/aeronautic-1.21.1
+bash scripts/update.sh
+```
+
+`update.sh` fetches, fast-forwards (or merges), stashes/restores local tracked-file edits, and reports the result. Runtime files (saves, logs, options) are gitignored, so pulls never touch them.
+
+Manual equivalent: `git pull --ff-only`.
+
+## Server
+
+Two ways:
+
+1. **Release zip** — download `aeronautic-<tag>-server.zip` from the GitHub Release, unzip, run `./start-server.sh`. It installs NeoForge server files on first run (needs network once), then launches with ZGC.
+2. **Git clone** — clone the repo, run `./scripts/build-release.sh` locally to produce the server zip, or copy `minecraft/{mods,config,kubejs,tacz,data}` into a server folder and use the same start script.
+
+Server mods = client mods minus the client-only list in `scripts/server-exclude.txt`.
+
+## Release CI/CD
+
+Push a tag `v*` (or run the workflow manually with a version):
+
+```bash
+git tag v1.2.0 && git push origin v1.2.0
+```
+
+The `Release` workflow builds both zips (`scripts/build-release.sh`) and attaches them to a GitHub Release.

@@ -1,0 +1,85 @@
+#set by the mod after filling in defaults once. leave this alone when editing the lists
+full_fluid_lists = true
+
+[consumption]
+	#Factor (multiplier) for fuel burnt by all engines, default = 1.0 / 100%
+	fuel = 1.0
+	#Multiplier for oil consumed by all aircraft engines.
+	oil = 1.0
+
+#Full fuel list for each piston engine family. Remove a fluid to disable it for that family.
+#Add quoted fluid IDs with a number, for example "tfmg:creosote" = 0.7.
+#the number represents the potency / power of the fuel. its currently only there as a placeholder, i want to add this in the future so keep everything at 1.0 for now.
+#A quoted #tag can also be added to allow all fluids in that tag.
+[fuels]
+
+	[fuels.inline]
+		"create_aviate:octanated_lava" = 1.0
+		"petrochem:gasoline" = 1.0
+		"createdieselgenerators:ethanol" = 1.0
+		"createdieselgenerators:gasoline" = 1.0
+		"createaddition:bioethanol" = 1.0
+		"tfmg:gasoline" = 1.0
+
+	[fuels.a_bank]
+		"create_aviate:octanated_lava" = 1.0
+		"petrochem:gasoline" = 1.0
+		"createdieselgenerators:ethanol" = 1.0
+		"createdieselgenerators:gasoline" = 1.0
+		"createaddition:bioethanol" = 1.0
+		"tfmg:gasoline" = 1.0
+
+	[fuels.v_bank]
+		"create_aviate:octanated_lava" = 1.0
+		"petrochem:gasoline" = 1.0
+		"createdieselgenerators:ethanol" = 1.0
+		"createdieselgenerators:gasoline" = 1.0
+		"createaddition:bioethanol" = 1.0
+		"tfmg:gasoline" = 1.0
+
+	[fuels.boxer]
+		"create_aviate:octanated_lava" = 1.0
+		"petrochem:gasoline" = 1.0
+		"createdieselgenerators:ethanol" = 1.0
+		"createdieselgenerators:gasoline" = 1.0
+		"createaddition:bioethanol" = 1.0
+		"tfmg:gasoline" = 1.0
+
+	[fuels.radial]
+		"create_aviate:octanated_lava" = 1.0
+		"petrochem:gasoline" = 1.0
+		"createdieselgenerators:ethanol" = 1.0
+		"createdieselgenerators:gasoline" = 1.0
+		"createaddition:bioethanol" = 1.0
+		"tfmg:gasoline" = 1.0
+
+	[fuels.rotary]
+		"create_aviate:octanated_lava" = 1.0
+		"petrochem:gasoline" = 1.0
+		"createdieselgenerators:ethanol" = 1.0
+		"createdieselgenerators:gasoline" = 1.0
+		"createaddition:bioethanol" = 1.0
+		"tfmg:gasoline" = 1.0
+
+	[fuels.large_radial]
+		"create_aviate:octanated_lava" = 1.0
+		"petrochem:gasoline" = 1.0
+		"createdieselgenerators:ethanol" = 1.0
+		"createdieselgenerators:gasoline" = 1.0
+		"createaddition:bioethanol" = 1.0
+		"tfmg:gasoline" = 1.0
+
+#Full list of engine oils. Use fluid IDs or #tags.
+[oils]
+	additional = ["create_aviate:castor_oil", "tfmg:lubrication_oil", "petrochem:lubricant"]
+
+#Full list of coolants. Use fluid IDs or #tags.
+#potency means how well a liquid cools an engine, currenly also only placeholders. sowwy
+[coolants]
+
+	[coolants.additional]
+		"create_aviate:profreeze" = 1.0
+		"minecraft:water" = 1.0
+		"estrogen:horse_urine" = 1.0
+		"create_aviate:antifreeze" = 1.0
+		"estrogen:filtrated_horse_urine" = 1.0

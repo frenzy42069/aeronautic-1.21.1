@@ -1,0 +1,18 @@
+filename = 'create-aviate-fuel-compat-1.2.0.jar'
+name = 'Create: Aviate - Fuel Compatibility'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Create:Aviate - Fuel Compatibility - 1.2.0'
+
+[download]
+hash = 'bc87fa693d606c2ebb76161e6184b0b30279fd13'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10426628
+project-id = 1756752

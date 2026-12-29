@@ -1,0 +1,16 @@
+filename = 'lrtactical-neoforge-1.21.1-0.4.4.jar'
+name = '[TACZ] LesRaisins Tactical Equipements'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '3131b5a815e02cc1c7eaaa4322797ff49e7b913e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9627914
+project-id = 1273094

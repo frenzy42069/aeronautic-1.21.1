@@ -1,0 +1,15 @@
+[auto_fix]
+	#Automatically detect and fix stuck virtual Fuel Hose Connectors that Create: Aviate failed to restore.
+	enabled = true
+	#If true, restores uncovered virtual connectors back into real Fuel Hose Connector blocks (preserving fluid and links). If false, removes them instead.
+	restoreInsteadOfRemove = true
+	#How often (in ticks) to scan loaded virtual connectors. 20 ticks = 1 second.
+	# Default: 20
+	# Range: 5 ~ 1200
+	checkIntervalTicks = 20
+	#How many consecutive checks a connector must remain uncovered before auto-fixing (must be longer than Create: Aviate's 1-second grace period).
+	# Default: 3
+	# Range: 2 ~ 60
+	graceChecks = 3
+	#Log automatic fixes to the server console.
+	logActions = true

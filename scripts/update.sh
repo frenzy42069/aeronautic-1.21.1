@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+# Update this Prism instance in place from its git remote.
+# Run from anywhere inside the instance folder:  bash scripts/update.sh
+set -euo pipefail
+
+ROOT="$(git rev-parse --show-toplevel 2>/dev/null)" || { echo "Not a git repository."; exit 1; }
+cd "$ROOT"
+
+BRANCH="$(git rev-parse --abbrev-ref HEAD)"
+git fetch --prune origin
+
+BEHIND="$(git rev-list --count "HEAD..origin/$BRANCH" 2>/dev/null || echo 0)"
+if [ "$BEHIND" -eq 0 ]; then
+  echo "Already up to date ($BRANCH @ $(git rev-parse --short HEAD))."
+  exit 0
+fi
+
+echo "Updating: $BEHIND new commit(s) on origin/$BRANCH"
+
+DIRTY="$(git status --porcelain --untracked-files=no)"
+STASHED=0
+if [ -n "$DIRTY" ]; then
+  echo "Local changes to tracked files — stashing:"
+  echo "$DIRTY"
+  git stash push -m "update.sh auto-stash $(date +%Y-%m-%dT%H:%M:%S)"
+  STASHED=1
+fi
+
+if git pull --ff-only; then
+  echo "Fast-forward to $(git rev-parse --short HEAD)."
+else
+  echo "Fast-forward failed (diverged) — merging."
+  git pull --no-edit || { echo "Merge conflict — resolve manually, then rerun."; exit 1; }
+fi
+
+if [ "$STASHED" -eq 1 ]; then
+  if git stash pop; then
+    echo "Local changes restored."
+  else
+    echo "Stash pop conflicted — keeping remote version of tracked files."
+    git checkout -- . || true
+    git stash drop || true
+  fi
+fi
+
+echo "Done. Launch the instance in Prism to apply."

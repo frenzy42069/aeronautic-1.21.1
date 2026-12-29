@@ -1,0 +1,18 @@
+filename = 'hosefix-1.1.0.jar'
+name = 'Create: Aviate - Visual Fuel Hose Connector Fix'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'hosefix-1.1.0.jar'
+
+[download]
+hash = 'bcc91405fa9d02c102aa4597ccf823b65ca74888'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10506365
+project-id = 1888043

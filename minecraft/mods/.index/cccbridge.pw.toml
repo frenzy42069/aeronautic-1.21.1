@@ -1,0 +1,16 @@
+filename = 'cccbridge-mc1.21.1-v1.7.3-neoforge.jar'
+name = 'CC:C Bridge'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '2f0df007d6ed849266a505f0854ab07f55a58b41'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8232436
+project-id = 656214

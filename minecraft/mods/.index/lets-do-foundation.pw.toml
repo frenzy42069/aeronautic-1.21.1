@@ -1,0 +1,16 @@
+filename = 'letsdo-foundation-neoforge-1.1.3.jar'
+name = "[Let's Do] Foundation"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '19013329d57de787694694afd56e7a0aba61929b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10535880
+project-id = 1733606

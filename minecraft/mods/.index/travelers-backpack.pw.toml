@@ -1,0 +1,16 @@
+filename = 'travelersbackpack-neoforge-1.21.1-10.1.43.jar'
+name = "Traveler's Backpack"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '93fa6a83da1a92786498528e0d87a57ecd084c9b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10344740
+project-id = 321117

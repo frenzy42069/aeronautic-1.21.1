@@ -1,0 +1,77 @@
+#Propellers
+#How propellers are drawn.
+[propellers]
+	#Blur a propeller once it is spinning too fast to follow.
+	blur = true
+
+#Lights
+#What a landing light draws.
+[lights]
+	#Light the blocks a lamp shines on. Off, the beam stays but nothing is lit.
+	blockLighting = true
+	#Show the dust in a beam.
+	particles = true
+	#Let a lamp in the world light a nearby sublevel.
+	sublevelLighting = true
+
+	#Shadows
+	#What casts a shadow in a lamp's light. All of it needs blockLighting on.
+	[lights.shadows]
+		#How sharp shadows are. High costs about twice Medium.
+		#Allowed Values: LOW, MEDIUM, HIGH
+		quality = "MEDIUM"
+		#Let ordinary blocks cast shadows.
+		fromBlocks = true
+		#Let players and mobs cast shadows.
+		fromEntities = true
+		#Let another sublevel's blocks cast shadows. Costly while it is moving.
+		fromSublevels = false
+
+#Controller
+#Flying with a gamepad, joystick or HOTAS. Seated, moving the stick takes the nearest yoke and the throttle sets the nearest push valve.
+[controller]
+	#Read a controller at all.
+	enabled = true
+	#Which controller, 0 to 15. -1 takes the first one plugged in.
+	# Default: -1
+	# Range: -1 ~ 15
+	device = -1
+	#Joystick axis for pitch. Gamepads always use the left stick.
+	# Default: 1
+	# Range: 0 ~ 15
+	pitchAxis = 1
+	#Joystick axis for roll.
+	# Default: 0
+	# Range: 0 ~ 15
+	rollAxis = 0
+	#Joystick axis for the throttle, -1 for none. Gamepads use the triggers.
+	# Default: 2
+	# Range: -1 ~ 15
+	throttleAxis = 2
+	#Joystick axis for the rudder pedals, -1 for none. Many sticks twist on axis 5. Gamepads use the right stick.
+	# Default: -1
+	# Range: -1 ~ 15
+	yawAxis = -1
+	#Push forward to climb.
+	invertPitch = false
+	#Flip roll.
+	invertRoll = false
+	#Flip the throttle, for a lever that reads backwards.
+	invertThrottle = false
+	#How far the stick moves before it counts.
+	# Default: 0.08
+	# Range: 0.0 ~ 0.5
+	deadzone = 0.08
+	#What a gamepad's sticks, triggers and buttons do. HATCH: yoke on the left stick, looking round on the right, pedals on the triggers, throttle a notch up on square (X) and down on cross (A), stick clicks for the two actions. CLASSIC: rudder on the right stick, throttle on the triggers.
+	#Allowed Values: HATCH, CLASSIC
+	layout = "HATCH"
+	#How fast the right stick turns your head, degrees a second at full tilt (HATCH layout).
+	# Default: 220.0
+	# Range: 30.0 ~ 720.0
+	lookSpeed = 220.0
+	#The key a gamepad's left stick click presses (HATCH layout), by its name in options.txt, empty for none.
+	action1 = "key.create_aviate.parachute"
+	#The key a gamepad's right stick click presses (HATCH layout), empty for none.
+	action2 = "key.create_aviate.cockpit_cursor"
+	#Where each axis sits at rest, from the controller screen's calibrate button, so a stick that drifts reads centered. Comma separated, axis 0 first.
+	resting = ""

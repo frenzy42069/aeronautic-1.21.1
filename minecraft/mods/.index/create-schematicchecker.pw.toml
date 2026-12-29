@@ -1,0 +1,16 @@
+filename = 'createschematicchecker-3.34.78-6.0-neoforge-1.21.1.jar'
+name = 'Create: Schematic Checker'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'da2010d5b46f059e60d36c2059d955aa583a951d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10516412
+project-id = 1357430

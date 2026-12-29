@@ -1,0 +1,53 @@
+# Client-only mods excluded from the dedicated server build.
+# One filename per line, matched exactly against minecraft/mods/. '#' comments allowed.
+# Keep in sync when adding/removing client-side mods.
+
+# UI / HUD / quality-of-life
+Controlling-neoforge-1.21.1-19.0.7.jar
+Fastquit-3.0.1+1.21.1neoforge.jar
+LongerChatHistory-neoforge-1.7.jar
+Mod Menu (NeoForge Edition) 1.21.1-1.0.2.jar
+MouseTweaks-neoforge-mc1.21-2.26.1.jar
+Searchables-neoforge-1.21.1-1.0.2.jar
+tab-list-neoforge-2.3.0+mc1.21.1.jar
+bettermounthudport-1.0.0.jar
+azimuth-1.4.10.jar
+chat_heads-0.15.7-neoforge-1.21.jar
+colorwheel-neoforge-1.3.3-mc1.21.1.jar
+better-advanced-tooltips-2101.1.0-build.5.jar
+appleskin-neoforge-mc1.21-3.0.9.jar
+dashpanels-2.1+neoforge1.21.1.jar
+minecraft-cursor-neoforge-3.11.3+1.21.1.jar
+ok_zoomer-neo-10.0.0-beta.15.jar
+
+# Rendering / shaders / textures
+ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar
+continuity-3.0.0+1.21.neoforge.jar
+puzzle-neoforge-2.3.0+1.21.1.jar
+polytone-1.21-5.3.10-neoforge.jar
+iris-neoforge-1.8.14-beta.1+mc1.21.1.jar
+sodium-neoforge-0.8.13+mc1.21.1.jar
+sodium-extra-neoforge-0.9.5+mc1.21.1.jar
+sodium-shadowy-path-blocks-neoforge-4.1.0.jar
+reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar
+entity_model_features-3.3.17-1.21-neoforge.jar
+entity_texture_features-7.2.11-1.21-neoforge.jar
+entityculling-neoforge-1.12.3-mc1.21.1.jar
+moreculling-neoforge-1.21.1-1.0.11.jar
+modelfix-1.21-1.10.jar
+lambdynamiclights-4.8.12+1.21.1.jar
+sable-dynamic-lights-1.21.1-2.0.1.jar
+resource_gamma_util-neoforge-1.21.1-1.4.0.jar
+BetterGrassify-1.7.0+neoforge.1.21.1.jar
+
+# Maps / replays
+xaerominimap-neoforge-1.21.1-26.6.0.jar
+xaeroworldmap-neoforge-1.21.1-1.47.0.jar
+reforgedplaymod-1.21.1-0.3.jar
+dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar
+
+# Recipe viewers (client-side)
+emi-1.1.24+1.21.1+neoforge.jar
+emi_enchanting-0.1.2+1.21+neoforge.jar
+emi_loot-0.7.10-1.21-neoforge.jar
+createemi-1.21.1-1.0.1.jar

@@ -1,0 +1,16 @@
+filename = 'dnd_aero_compat-1.0.0.jar'
+name = "Create: Design n' Decor - Aeronautics Compat"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '6013c41135d21bee109006e4abaa52452b680e5d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8362689
+project-id = 1596485

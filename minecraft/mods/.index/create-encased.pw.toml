@@ -1,0 +1,16 @@
+filename = 'Create-Encased-1.21.1-1.10.1-fix1.jar'
+name = 'Create Encased'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '2499c4fb1c18638206f230d55b7c8335e621ee78'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9673130
+project-id = 829380

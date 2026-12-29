@@ -1,0 +1,16 @@
+filename = 'CBCmoreshells-1.5.1.jar'
+name = 'CBC Enchanced Shells [Create Big Cannons]'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '92ad06777bc97990f86996bc553978e41d6f35b1'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9336668
+project-id = 1489732

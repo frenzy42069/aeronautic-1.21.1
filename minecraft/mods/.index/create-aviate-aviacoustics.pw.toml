@@ -1,0 +1,21 @@
+filename = 'create-aviate-engine-sounds-0.1.0.jar'
+name = 'Create: Aviate - Better Engine Sounds - Aviacoustics'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'C:A - Aviacoustics - V1'
+
+[download]
+hash = 'e0dab8feb8a759ed2e988594b7362559e50f6045'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10537937
+project-id = 1894365
+
+[[x-prismlauncher-dependencies]]
+addonId = '1618551'
+type = 'REQUIRED'

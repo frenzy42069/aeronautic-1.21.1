@@ -1,0 +1,16 @@
+filename = 'SpiderOverhaul-0.1.1-NeoForge-v1.21.jar'
+name = 'Spider Overhaul'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'c174f041c69cc869cfb8f22867ac6d1c7af3dff544eeb6f639b5b208e179e3f4d0762c743fa1501b601b24cae7884a2afb2923c7d7aa609988bc728f86773812'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/jEnrr5I7/versions/p7Ic5qqO/SpiderOverhaul-0.1.1-NeoForge-v1.21.jar'
+
+[update.modrinth]
+mod-id = 'jEnrr5I7'
+version = 'p7Ic5qqO'

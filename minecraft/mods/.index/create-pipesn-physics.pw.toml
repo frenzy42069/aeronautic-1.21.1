@@ -1,0 +1,16 @@
+filename = 'pipesnphysics-3.4.0.jar'
+name = "Create: Pipes'n Physics"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'f0d8a43bdb933a94b99aae6dda5ce01adccaff3a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10381174
+project-id = 1526086

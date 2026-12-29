@@ -1,0 +1,35 @@
+# --- per-client runtime state (never tracked, so `git pull` never conflicts) ---
+minecraft/saves/
+minecraft/logs/
+minecraft/crash-reports/
+minecraft/screenshots/
+minecraft/replay_recordings/
+minecraft/Distant_Horizons_server_data/
+minecraft/xaero/
+minecraft/XaeroWaypoints_BACKUP240807/
+minecraft/tacz+1.20.1/
+minecraft/create_radar_debug/
+minecraft/debug/
+minecraft/moddata/
+minecraft/schematics/
+minecraft/skin_palettes/
+minecraft/local/
+minecraft/downloads/
+minecraft/.cache/
+minecraft/.mixin.out/
+minecraft/.sable/
+minecraft/.replay_cache/
+minecraft/aviate_cache/
+minecraft/command_history.txt
+minecraft/emi.json
+minecraft/hotbar.nbt
+minecraft/options.txt
+minecraft/ponders_watched*.json
+minecraft/quantified-api.log
+minecraft/servers.dat*
+minecraft/usercache.json
+minecraft/usernamecache.json
+minecraft/icon.png
+
+# --- build output ---
+dist/

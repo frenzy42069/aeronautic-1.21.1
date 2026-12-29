@@ -1,0 +1,16 @@
+filename = 'create_ore_excavation_plus-0.2.6-1.21.1.jar'
+name = 'Create Ore Excavation Plus'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '614a5e360f15d58c764cb178708b4a5e623952b1'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9973061
+project-id = 730824

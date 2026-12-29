@@ -1,0 +1,16 @@
+filename = 'ourproperty-0.1.1-prototype.jar'
+name = "Create: On the Move + Steam 'n' Rails compat"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'f74b31dc0c8f4e678eb0c3e07114b71ab58bd21f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9113060
+project-id = 1735901

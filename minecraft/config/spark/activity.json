@@ -1,0 +1,28 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "Danik1087",
+      "uniqueId": "87170556-38b6-4295-94fe-231c3e3b5ea9"
+    },
+    "time": 1798272587537,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/HsKfAl4BF1"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Danik1087",
+      "uniqueId": "87170556-38b6-4295-94fe-231c3e3b5ea9"
+    },
+    "time": 1798271202757,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/fwdl3jH1wG"
+    }
+  }
+]

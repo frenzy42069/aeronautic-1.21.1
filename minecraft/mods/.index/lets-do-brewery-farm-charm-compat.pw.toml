@@ -1,0 +1,16 @@
+filename = 'letsdo-brewery-neoforge-2.1.15.jar'
+name = "[Let's Do] Brewery - Farm&Charm Compat"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '6803e920e04516e4059b25fe0b07e64fe339a459'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10131498
+project-id = 1038106

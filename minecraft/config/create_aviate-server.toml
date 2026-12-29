@@ -1,0 +1,38 @@
+#Propellers
+#Propellers, and starting the engines behind them.
+[propellers]
+	#Engines are started by swinging the propeller unless a redstone starter is fitted.
+	handStarting = true
+	#Chance a cold engine catches on each hard swing of the propeller in mild weather. Cold air lowers it, an engine that just ran is far easier.
+	# Default: 0.3
+	# Range: 0.01 ~ 1.0
+	handStartingChance = 0.3
+
+#Crashes
+#An aircraft that stops hard blows up. Whether the blast breaks blocks is the gamerule aviateExplosionsBreakBlocks.
+[crashes]
+	#Hard crashes explode at all.
+	explode = true
+	#How much speed, in blocks a second, an aircraft has to lose within a third of a second for it to count as a crash.
+	# Default: 22.0
+	# Range: 5.0 ~ 200.0
+	speed = 22.0
+
+#Cold
+#The air cools as you climb, about a degree every ten blocks above sea level, starting warmer in deserts and colder in snow.
+[cold]
+	#Below freezing, out in the open, players frost over unless they wear a scarf or sit under a roof. Fifteen below and colder, it hurts.
+	altitudeCold = true
+
+#Wings
+#How the wings fly.
+[wings]
+	#How much lift a wing makes, against what Aeronautics would give a block of it. Drag stays as it is.
+	# Default: 0.7
+	# Range: 0.05 ~ 4.0
+	lift = 0.7
+	#How big aircraft are built: blocks to the meter. 1.5 is the scale most builds use (a 10.5 m wingspan comes out about 16 blocks). Set 1 if your server builds one block to the meter.
+	#The Airfoil Diagram reads its wings as the real aircraft that size.
+	# Default: 1.5
+	# Range: 1.0 ~ 2.0
+	scale = 1.5

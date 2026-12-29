@@ -1,0 +1,5 @@
+#Sat Dec 26 15:17:39 MSK 2026
+SSR_STEPS=20
+VL_SAMPLES=6
+shadowDistance=96.0
+shadowMapResolution=1536

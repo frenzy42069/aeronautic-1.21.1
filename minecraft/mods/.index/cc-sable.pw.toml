@@ -1,0 +1,16 @@
+filename = 'cc_sable-neoforge-1.3.4.jar'
+name = 'CC: Sable'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'cdc65c3a991519fb96a72904a02a5a16145431fa'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8081540
+project-id = 1475663

@@ -1,0 +1,16 @@
+filename = 'createpropulsion-2.1.jar'
+name = 'Create Propulsion: Simulated'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '102e89bb34be37f7e856d8f27903bcb67d08dc8e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9949658
+project-id = 1522736

@@ -1,0 +1,16 @@
+filename = 'createemi-1.21.1-1.0.1.jar'
+name = 'Create EMI'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '1188b2a90504412b974b17d498547d20f756a646'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10172587
+project-id = 1861246

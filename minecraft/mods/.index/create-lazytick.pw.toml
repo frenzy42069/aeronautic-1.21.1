@@ -1,0 +1,16 @@
+filename = 'CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar'
+name = 'Create:LazyTick'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '67ad3b5766c8965804cd2fcf5b3ee3fe1f1b537d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10085140
+project-id = 1409401

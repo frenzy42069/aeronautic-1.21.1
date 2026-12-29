@@ -1,0 +1,16 @@
+filename = 'tab-list-neoforge-2.3.0+mc1.21.1.jar'
+name = 'Tab List'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'efcfcacab57559b54ab0e467d483a4e1fa15d83c48783e76b81bd409c82ecf61c98b54aff3c73ddaaf8a1b98a5dc3b1adf3a86b41b8f0a3e32775b11b4354b73'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9J38edBm/versions/JMhGdJHw/tab-list-neoforge-2.3.0%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = '9J38edBm'
+version = 'JMhGdJHw'

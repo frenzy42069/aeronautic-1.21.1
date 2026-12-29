@@ -1,0 +1,16 @@
+filename = 'ExtraQuests-2.0.3-1.21.1-NeoForge.jar'
+name = 'ExtraQuests [FTB Quests]'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '5bf452cb5620ddc09b9d9c12465046a187172408'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10081007
+project-id = 964194
