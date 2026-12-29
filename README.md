@@ -50,6 +50,38 @@ Two ways:
 
 Server mods = client mods minus the client-only list in `scripts/server-exclude.txt`.
 
+## Config overrides (defaults survive client edits)
+
+- `minecraft/config/` — **tracked** pack defaults. Pulled on every update.
+- `minecraft/config-local/` — **ignored** client overrides, same relative paths.
+- `scripts/update.sh` re-applies `config-local/` over `config/` after every pull, so your tweaks survive updates; upstream default changes apply to files you haven't overridden.
+- `minecraft/saves/`, `logs/`, `options.txt`, etc. are fully ignored — never pulled, never pushed.
+
+Create an override and edit it:
+
+```bash
+scripts/config-edit.sh aeronautics-client.toml   # copies config/ → config-local/, opens editor
+```
+
+Reset one file to the pack default: `rm minecraft/config-local/aeronautics-client.toml`.
+
+## Authoring a release (change defaults, remove resourcepacks)
+
+Work in the repo (= the instance folder), commit, tag, push. CI builds + publishes automatically:
+
+```bash
+# change a default config
+$EDITOR minecraft/config/aeronautics-server.toml
+
+# remove resourcepacks (the 143MB one is LFS-tracked; git rm handles it)
+git rm "minecraft/resourcepacks/Crystal Vanilla Tweaks 1.2 1.21x.zip"
+
+git commit -am "tune defaults; drop Crystal Vanilla Tweaks"
+git tag v1.3.0 && git push origin main --tags
+```
+
+Clients then run `bash scripts/update.sh`. Removed tracked files (resourcepacks, mods) are deleted locally by the pull; added/changed ones arrive via pull + `git lfs pull`.
+
 ## Release CI/CD
 
 Push a tag `v*` (or run the workflow manually with a version):

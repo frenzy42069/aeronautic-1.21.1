@@ -6,12 +6,21 @@ set -euo pipefail
 ROOT="$(git rev-parse --show-toplevel 2>/dev/null)" || { echo "Not a git repository."; exit 1; }
 cd "$ROOT"
 
+# Client config overrides (minecraft/config-local/) win over pulled defaults.
+apply_overrides() {
+  if [ -d minecraft/config-local ]; then
+    cp -a minecraft/config-local/. minecraft/config/
+    echo "Applied config-local overrides onto minecraft/config/."
+  fi
+}
+
 BRANCH="$(git rev-parse --abbrev-ref HEAD)"
 git fetch --prune origin
 
 BEHIND="$(git rev-list --count "HEAD..origin/$BRANCH" 2>/dev/null || echo 0)"
 if [ "$BEHIND" -eq 0 ]; then
   echo "Already up to date ($BRANCH @ $(git rev-parse --short HEAD))."
+  apply_overrides
   exit 0
 fi
 
@@ -43,7 +52,7 @@ if [ "$STASHED" -eq 1 ]; then
   fi
 fi
 
-# Pull LFS objects for large binaries (big resourcepacks / mods)
+# LFS objects for large binaries (big resourcepacks / mods)
 if [ -f .gitattributes ] && grep -q 'filter=lfs' .gitattributes; then
   if command -v git-lfs >/dev/null 2>&1; then
     git lfs pull || echo "git lfs pull failed — run: git lfs install && git lfs pull"
@@ -53,4 +62,5 @@ if [ -f .gitattributes ] && grep -q 'filter=lfs' .gitattributes; then
   fi
 fi
 
+apply_overrides
 echo "Done. Launch the instance in Prism to apply."

@@ -1,5 +1,6 @@
 # --- per-client runtime state (never tracked, so `git pull` never conflicts) ---
 minecraft/saves/
+minecraft/config-local/
 minecraft/logs/
 minecraft/crash-reports/
 minecraft/screenshots/
