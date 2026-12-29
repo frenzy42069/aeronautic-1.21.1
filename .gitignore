@@ -1,6 +1,11 @@
 # --- per-client runtime state (never tracked, so `git pull` never conflicts) ---
 minecraft/saves/
 minecraft/config-local/
+# runtime-written config artifacts (rewritten by mods/Iris on launch)
+minecraft/config/CSC/Log/
+minecraft/config/iris.properties
+minecraft/config/fabric/indigo-renderer.properties
+minecraft/config/**/*.bak
 minecraft/logs/
 minecraft/crash-reports/
 minecraft/screenshots/
