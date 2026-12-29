@@ -43,4 +43,14 @@ if [ "$STASHED" -eq 1 ]; then
   fi
 fi
 
+# Pull LFS objects for large binaries (big resourcepacks / mods)
+if [ -f .gitattributes ] && grep -q 'filter=lfs' .gitattributes; then
+  if command -v git-lfs >/dev/null 2>&1; then
+    git lfs pull || echo "git lfs pull failed — run: git lfs install && git lfs pull"
+  else
+    echo "WARNING: repo uses Git LFS but git-lfs is not installed."
+    echo "  Install git-lfs, then run: git lfs install && git lfs pull"
+  fi
+fi
+
 echo "Done. Launch the instance in Prism to apply."

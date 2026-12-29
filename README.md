@@ -15,8 +15,17 @@ Minecraft 1.21.1 modpack (NeoForge 21.1.268) shipped as a **PrismLauncher instan
 
 ## Client install
 
+Large binaries (big resourcepacks, large mods) are stored in **Git LFS**. One-time setup:
+
+```bash
+git lfs install   # global, once per machine
+```
+
+Then clone straight into the Prism instances folder:
+
 ```bash
 git clone <repo-url> ~/.local/share/PrismLauncher/instances/aeronautic-1.21.1
+cd ~/.local/share/PrismLauncher/instances/aeronautic-1.21.1 && git lfs pull
 ```
 
 Prism picks up `instance.cfg` from the folder automatically. Java is resolved per-client (`AutomaticJava=true`), no absolute paths baked in.
@@ -28,7 +37,7 @@ cd ~/.local/share/PrismLauncher/instances/aeronautic-1.21.1
 bash scripts/update.sh
 ```
 
-`update.sh` fetches, fast-forwards (or merges), stashes/restores local tracked-file edits, and reports the result. Runtime files (saves, logs, options) are gitignored, so pulls never touch them.
+`update.sh` fetches, fast-forwards (or merges), stashes/restores local tracked-file edits, pulls LFS objects, and reports the result. Runtime files (saves, logs, options) are gitignored, so pulls never touch them — only changed binaries move over the wire.
 
 Manual equivalent: `git pull --ff-only`.
 
