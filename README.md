@@ -41,6 +41,21 @@ bash scripts/update.sh
 
 Manual equivalent: `git pull --ff-only`.
 
+## Windows clients
+
+Install **Git for Windows** (includes git, bash and git-lfs), then once per machine:
+
+```
+git lfs install
+```
+
+Update with either:
+
+- double-click `scripts\update.cmd`, or from cmd.exe: `scripts\update.cmd`
+- or Git Bash: `bash scripts/update.sh`
+
+`.gitattributes` pins `*.sh` to LF so Windows checkouts never mangle the scripts.
+
 ## Server
 
 Two ways:
